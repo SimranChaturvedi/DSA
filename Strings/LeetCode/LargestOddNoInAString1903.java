@@ -30,7 +30,7 @@ public class LargestOddNoInAString1903 {
     }
 
     public static void main(String[] args) {
-        String s = "52";
+        String s = "35427";
         LargestOddNoInAString1903 obj = new LargestOddNoInAString1903();
         String result = obj.largestOddNumber(s);
         System.out.println(result);
