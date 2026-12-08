@@ -26,6 +26,7 @@ public class FindSmallestElement {
     public static void main(String[] args) {
         // to demonstrate null version
 //        int[] arr = null;
+//        int[] arr = {}; -> indicate empty array
         int arr[]= {1,2,3,4,6,7};
         System.out.println(findSmallest(arr));
     }
@@ -33,3 +34,9 @@ public class FindSmallestElement {
 
 //Time Complexity  -> O(n)
 //Space Complexity -> O(1)
+//Important interview point: Always check arr == null before accessing arr.length, otherwise you'll get a NullPointerException.
+
+//null	No array object is referenced
+//{}	Array exists, but contains zero elements
+
+//Both are different situations, even though we handle them using the same exception type.
